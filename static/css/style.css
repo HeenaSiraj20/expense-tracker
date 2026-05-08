@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.logout-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.income p { color: #11998e; }
+.expense p { color: #ff4757; }
+.balance p { color: #667eea; }
+
+.add-form {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.add-form h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.form-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-group input,
+.form-group select {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    min-width: 150px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #11998e;
+}
+
+.form-group button {
+    padding: 12px 25px;
+    background: #11998e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.form-group button:hover {
+    background: #0d7a6e;
+}
+
+.ai-message {
+    margin-top: 10px;
+    color: #11998e;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.chart-container {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.chart-container h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.transactions {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.transactions h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.transaction-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.transaction-item .description {
+    flex: 1;
+    font-weight: bold;
+    color: #333;
+}
+
+.transaction-item .category {
+    padding: 4px 10px;
+    background: #e8f5e9;
+    color: #11998e;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.transaction-item .amount {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.transaction-item .amount.income {
+    color: #11998e;
+}
+
+.transaction-item .amount.expense {
+    color: #ff4757;
+}
+
+.transaction-item .delete-btn {
+    padding: 5px 10px;
+    background: #ff4757;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.empty-msg {
+    text-align: center;
+    color: #aaa;
+    padding: 30px;
+}
+
+/* Auth Pages */
+.auth-container {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    text-align: center;
+    margin: 100px auto;
+}
+
+.auth-container h1 {
+    color: #11998e;
+    margin-bottom: 5px;
+}
+
+.auth-container h2 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.auth-container p {
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-container input {
+    padding: 12px 15px;
+    border: 2px solid #11998e;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.auth-container button {
+    padding: 12px;
+    background: #11998e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.auth-container button:hover {
+    background: #0d7a6e;
+}
+
+.auth-container a {
+    color: #11998e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
